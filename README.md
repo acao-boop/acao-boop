@@ -1,9 +1,5 @@
 # Andrew Cao
 
-*scholar · writer · digital mason*
-
-I study English & Religion at Penn and build picture books for scholars, students, and adults with too much spare time.
-
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://enoch.andrewcao.org/"><img src="images/enoch.jpg" alt="Enoch: the home page, a manuscript battle scene under the Enoch logo"></a><br><b><a href="https://enoch.andrewcao.org/">Enoch</a></b>, 2026 · Reference site<br>A personal library of religion: entries on esotericism, curated reading rooms, a figure tree branching across time and maps, all leading to primary texts, scholarship, museums, all with more than 500 sources.</td>
